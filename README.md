@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Webcam Access Monitor
 
 A beginner-friendly cybersecurity tool designed to detect when your system's webcam is being accessed by any application. This project helps raise awareness about potential malware or "camfecting" (webcam hacking).
@@ -39,3 +40,6 @@ Webcam hacking is a serious privacy threat. Malware can silently activate your c
 - `requirements.txt`: List of Python libraries needed.
 - `logs.txt`: File where access events are recorded.
 - `README.md`: This documentation.
+=======
+# webcam-access-monitor
+>>>>>>> c1ec3ba0c726146045c5c9d504371edf4589db56
