@@ -1,0 +1,2 @@
+# Webcam Access Monitor Logs
+# Format: [YYYY-MM-DD HH:MM:SS] - Event

@@ -1,0 +1,7 @@
+{
+  "name": "Webcam Access Monitor",
+  "description": "A cybersecurity awareness tool that detects when the system webcam is being accessed and logs the events.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
